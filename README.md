@@ -2,10 +2,6 @@
 
 **Run a company of AI employees on your own PC — with the Claude or ChatGPT subscription you already pay for.**
 
-<!-- 영문판 화면 캡처는 홍보 담당이 찍어 넣음 — 그림을 올린 뒤 아래 줄의 주석을 벗긴다
-![DAION AI Office](screenshot.png)
--->
-
 DAION turns the AI coding tools you already have (Claude Code, Codex CLI) into an office you can see. Each AI employee works in its own folder. You give instructions in plain language and approve what matters in the Approvals tab.
 
 - **An office, not a terminal.** Your employees sit in an office, and you can see who is working, who is waiting and what each one is doing.
